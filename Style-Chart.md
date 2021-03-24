@@ -49,6 +49,12 @@ Energy Syphoning: Heal 10 Stamina when getting a kill.: 4 points, max 5
 
 Reloader: Reduces current cooldowns by 8% when you get a kill.: 6 points, max 5
 
+HP Break: When below 30% HP, cause HP to recover by +5 points more during Natural HP Regen.: 5 points, max 5
+
+MP Break: When below 30% HP, cause MP to recover by +8 points more during Natural HP Regen.: 5 points, max 5 
+
+Adrenaline Rush: Reset the cooldown of all skills upon reaching below 30% HP once per stock. 25 points, max 1
+
 Status Purify: Heal all negative statuses after getting a kill.: 15 points, max 1
 
 Sea Fin: Allows you to swim faster and be able to breath underwater.: 10 points, max 1
